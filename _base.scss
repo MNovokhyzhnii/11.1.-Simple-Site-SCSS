@@ -1,0 +1,13 @@
+body {
+  font-family: $font-main;
+  margin: 0;
+  padding: 0;
+  background-color: $color-bg;
+  color: $color-text;
+}
+
+.container {
+  padding: 0 16px;
+  width: 100%;
+  box-sizing: border-box;
+}

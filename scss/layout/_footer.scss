@@ -1,0 +1,11 @@
+@use '../abstracts' as *;
+
+.footer {
+  background-color: $color-white;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+
+  h3, p { margin: 5px 0; }
+}

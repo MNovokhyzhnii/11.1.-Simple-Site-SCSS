@@ -1,0 +1,37 @@
+@use 'variables' as *;
+
+@mixin flex-center($direction: row, $gap: 0) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+@mixin respond($point) {
+  @if $point == md {
+    @media (min-width: $bp-md) { @content; }
+  } @else if $point == lg {
+    @media (min-width: $bp-lg) { @content; }
+  }
+}
+
+@mixin container-widths {
+  @include respond(md) { max-width: $container-md; margin: 0 auto; }
+  @include respond(lg) { max-width: $container-lg; }
+}
+
+@mixin button-base {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: $color-primary;
+  color: $color-white;
+  text-decoration: none;
+  margin: 10px auto;
+  text-align: center;
+  border-radius: $radius-sm;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}

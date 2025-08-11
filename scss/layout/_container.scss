@@ -1,0 +1,8 @@
+@use '../abstracts' as *;
+
+.container {
+  padding: 0 $container-padding-x;
+  width: 100%;
+  box-sizing: border-box;
+  @include container-widths;
+}

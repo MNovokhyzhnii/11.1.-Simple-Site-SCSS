@@ -1,0 +1,27 @@
+@use '../abstracts' as *;
+
+.color-block {
+  background-color: $color-primary;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+  padding: 20px;
+  justify-items: center;
+  color: $color-white;
+
+  .item-section__group {
+    @include flex-center(row, 12px);
+  }
+
+  &__item {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .h3-text {
+    font-weight: 400;
+    opacity: 0.9;
+    margin: 0;
+  }
+}

@@ -1,0 +1,38 @@
+.header {
+  background-color: $color-white;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+  &__list {
+    @include flex-center(column, 10px);
+    padding: 0;
+
+    @include media(md) {
+      flex-direction: row;
+    }
+  }
+
+  &__nav {
+    margin-top: 10px;
+
+    @include media(md) {
+      margin-top: 0;
+    }
+  }
+
+  &__link {
+    text-decoration: none;
+    color: $color-text;
+    font-weight: 600;
+
+    &--active {
+      color: $color-primary;
+    }
+  }
+
+  @include media(lg) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
